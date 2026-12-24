@@ -26,7 +26,9 @@ held up. Most of what I build starts as a question I want a defensible answer to
 | --- | --- | --- |
 | **[Spotting Fake News](https://github.com/rowan055/Spotting_fake_news)** | Fake vs real news classification on 44,898 articles, comparing three text representations against three classifiers | Best model 99.4% accuracy in-dataset, and 75.7% on an independent 4,009-article set, the number that shows how well it really generalises |
 | **[Insight dashboard](https://github.com/rowan055/insight-streamlit-dashboard)** | A Streamlit and Plotly app that turns any CSV into KPIs, correlations, distributions and categorical breakdowns | Opens on bundled sample data, no setup, four analysis tabs |
-| **[Fillo](https://github.com/merhanmedhat2006-max/fillo)** (team, AI312) | Web app that fills forms from a CV using Gemini plus a fuzzy system, built with a FastAPI backend | I optimised the fuzzy decision thresholds with a genetic algorithm, particle swarm and ant colony optimisation, then added an MLP module that learns the assignment step |
+| **[Fillo](https://github.com/rowan055/fillo)** (team, AI312) | Web app that fills forms from a CV using Gemini plus a fuzzy system, built with a FastAPI backend | I optimised the fuzzy decision thresholds with a genetic algorithm, particle swarm and ant colony optimisation, then added an MLP module that learns the assignment step |
+| **[UGENTIX](https://github.com/rowan055/ugentix-v2)** (team) | Website testing and market research in one report, combining visitor journeys and customer research | I contributed to several parts of the project |
+| **[AGENT-RAA](https://github.com/rowan055/AGENT-RAA)** (team) | A puzzle-adventure game set across three eras, with an AI guide | I contributed to several parts of the project |
 
 ## Toolbox
 
