@@ -43,5 +43,6 @@ held up. Most of what I build starts as a question I want a defensible answer to
 
 ## Let's talk
 
+Portfolio: [rowan055.github.io/rowan-afifi](https://rowan055.github.io/rowan-afifi/)
 LinkedIn: [rowan-mahmoud-afifi](https://www.linkedin.com/in/rowan-mahmoud-afifi)
 Email: rowanafifi0@gmail.com
